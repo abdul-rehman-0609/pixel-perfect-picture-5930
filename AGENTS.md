@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture Decisions
+- Keep shared demo records and their interactive state in a browser-side provider above the file-based screens, so every view presents one consistent investigation.

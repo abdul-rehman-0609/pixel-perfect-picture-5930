@@ -1,0 +1,5 @@
+- [x] Review the TR@CE demo brief and establish the shared dashboard structure.
+- [ ] Build the shared transaction, alert, ring, and case demo state.
+- [ ] Implement the five connected screens and report/download interactions.
+- [ ] Add focused tests and verify the main flows at desktop and mobile widths.
+- [ ] Check current preview diagnostics and commit the completed work.
