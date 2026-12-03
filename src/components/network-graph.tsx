@@ -15,9 +15,9 @@ interface NetworkGraphProps {
 export function NetworkGraph({ accounts, links, onSelectAccount, compact = false }: NetworkGraphProps) {
   return (
     <ClientOnly
-      fallback={<div className="h-[420px] animate-pulse rounded-md bg-muted" aria-label="Loading network graph" />}
+      fallback={<div className={compact ? "h-[340px] animate-pulse rounded-md bg-muted" : "h-[420px] animate-pulse rounded-md bg-muted"} aria-label="Loading network graph" />}
     >
-      <Suspense fallback={<div className="h-[420px] animate-pulse rounded-md bg-muted" aria-label="Loading network graph" />}>
+      <Suspense fallback={<div className={compact ? "h-[340px] animate-pulse rounded-md bg-muted" : "h-[420px] animate-pulse rounded-md bg-muted"} aria-label="Loading network graph" />}>
         <ForceGraphCanvas
           accounts={accounts}
           links={links}

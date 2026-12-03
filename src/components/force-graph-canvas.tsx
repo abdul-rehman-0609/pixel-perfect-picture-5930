@@ -53,7 +53,7 @@ export default function ForceGraphCanvas({
   }, [compact]);
 
   return (
-    <div ref={containerRef} className="h-[420px] w-full overflow-hidden rounded-md bg-background" aria-label="Interactive transfer network">
+    <div ref={containerRef} className={compact ? "h-[340px] w-full overflow-hidden rounded-md bg-background" : "h-[420px] w-full overflow-hidden rounded-md bg-background"} aria-label="Interactive transfer network">
       <ForceGraph2D
         graphData={graphData}
         width={dimensions.width}

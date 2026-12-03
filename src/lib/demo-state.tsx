@@ -71,8 +71,9 @@ export function DemoProvider({ children }: { children: ReactNode }) {
       return transaction;
     });
     sequenceRef.current += newTransactions.length;
-    setTransactions((current) => [...newTransactions.reverse(), ...current].slice(0, 12));
-    setAlerts((current) => [...newTransactions.map(alertFromTransaction).reverse(), ...current].slice(0, 8));
+    const newestFirst = [...newTransactions].reverse();
+    setTransactions((current) => [...newestFirst, ...current].slice(0, 12));
+    setAlerts((current) => [...newestFirst.map(alertFromTransaction), ...current].slice(0, 8));
     setScreenedToday((current) => current + newTransactions.length);
     setAlertsRaised((current) => current + newTransactions.length);
   };
